@@ -1,5 +1,5 @@
 ### EVL wiki
 
-Some discussions can be seen here.
+Some important topics can be seen here.
 
 [Modularization](Modularization)
