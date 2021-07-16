@@ -14,6 +14,9 @@ $ ./deploy.sh ../evl
 ```
 Then you can commit and push the EVL project and the *github pages* will be automatically regenerated.
 
+### New EVL version
+
+Do not forget to update the website before creating a release to the EVL project.
 
 
 ### Maintenance
