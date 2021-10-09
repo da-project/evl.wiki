@@ -18,11 +18,3 @@ Then you can commit and push the EVL project and the *github pages* will be auto
 
 Do not forget to update the website before creating a release to the EVL project.
 
-
-### Maintenance
-
-As the website depends on **hugo** and **docsy**, they sometimes must be updated. **Docsy** also depends on **npm** packages that must be sometimes updated: autoprefixer, postcss, postcss-cli.
-
-Important note 16/07/21:  
-Docsy is broken after update of all the pre-cited components.  
-It can be solved: remove third argument true from the call to *bg-gradient-variant* (bootstrap function).
